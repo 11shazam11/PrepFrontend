@@ -1,0 +1,91 @@
+/* home.module.css */
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px;
+  background: linear-gradient(to right, #fdfbfb, #ebedee);
+  min-height: 100vh;
+  gap: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.leftPanel,
+.rightPanel {
+  flex: 1;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.heading {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.promptForm,
+.uploadForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.promptInput,
+.fileInput {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  outline: none;
+  transition: border 0.3s;
+  font-size: 1rem;
+}
+
+.promptInput:focus,
+.fileInput:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.sendBtn,
+.uploadBtn,
+.questionBtn {
+  padding: 12px 20px;
+  background-color: #3498db;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sendBtn:disabled {
+  background-color: #95a5a6;
+  cursor: not-allowed;
+}
+
+.sendBtn:hover:not(:disabled),
+.uploadBtn:hover,
+.questionBtn:hover {
+  background-color: #2c80b4;
+}
+
+.questionBtn {
+  margin-top: 20px;
+  background-color: #2ecc71;
+}
+
+.questionBtn:hover {
+  background-color: #27ae60;
+}
+
+.uploadLabel {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: -10px;
+  color: #555;
+}
